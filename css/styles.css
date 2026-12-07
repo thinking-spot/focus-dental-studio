@@ -314,6 +314,90 @@ h2.section-title {
 
 .card-grid-2 { grid-template-columns: repeat(2, 1fr); }
 
+.page-intro {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--navy);
+  max-width: 760px;
+  margin: 0 auto 64px;
+}
+
+.section-cta { margin-top: 36px; }
+
+.card-narrow { max-width: 720px; margin: 36px auto 0; text-align: left; }
+
+.page-hero .section-label { margin-bottom: 14px; }
+
+.page-intro:last-child { margin-bottom: 0; }
+
+/* Technology page: alternating text / card sections */
+.tech-section { scroll-margin-top: 40px; }
+
+@media (min-width: 901px) {
+  .split-reverse > :first-child { order: 2; }
+}
+
+.split-reverse > .service-card:nth-child(even) { border-top-color: var(--blue); }
+
+/* ---------- Technology strip (homepage) ---------- */
+section.tech-strip {
+  background: linear-gradient(120deg, #ddf1fb 0%, #e3f4fc 55%, #e0f4e9 100%);
+  padding: 44px 0;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.tech-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+  padding: 24px 16px 22px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  text-decoration: none;
+  transition: box-shadow 0.18s, border-color 0.18s;
+}
+
+.tech-item:hover { box-shadow: var(--shadow); border-color: #c8d4e0; }
+
+.tech-item:focus-visible { outline: 3px solid var(--blue-dark); outline-offset: 2px; }
+
+.tech-icon {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  background: var(--mist);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tech-icon svg { width: 32px; height: 32px; }
+
+.tech-item:nth-child(1) .tech-icon { background: #e3f2fb; }
+.tech-item:nth-child(2) .tech-icon { background: #e4f4ea; }
+.tech-item:nth-child(3) .tech-icon { background: #e9e9f4; }
+.tech-item:nth-child(4) .tech-icon { background: #e3f2fb; }
+
+.tech-title {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 1.02rem;
+  line-height: 1.3;
+  color: var(--navy);
+}
+
+.tech-caption { color: var(--ink-soft); font-size: 0.95rem; line-height: 1.45; }
+
 .card {
   background: var(--white);
   border: 1px solid var(--border);
@@ -448,6 +532,13 @@ ul.checklist li::before {
   border-radius: var(--radius);
   overflow: hidden;
   box-shadow: var(--shadow-soft);
+}
+
+.team-photo {
+  display: block;
+  margin: 40px auto 0;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(43, 42, 92, 0.10);
 }
 
 .team-card img {
@@ -705,6 +796,7 @@ footer.site-footer {
   .service-detail-item summary { padding: 20px 24px; }
   .service-detail-body { padding: 2px 24px 24px; }
   .faq-grid { grid-template-columns: 1fr; }
+  .tech-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 640px) {

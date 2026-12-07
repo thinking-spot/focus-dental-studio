@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- DRAFT PAGE. Not in the top nav or footer yet (waiting on photos). Linked only from the homepage icon row.
+       To launch: add the five photos (see the TODO comments in each section), then add an "Our Technology" item to the
+       nav and the footer "Explore" list on every page. With "Home" removed from the nav, adding it gives six items that
+       fit on one row from ~1096px (windows narrower than that wrap). To keep iPad-landscape widths on one row, also
+       tighten nav spacing at <=1240px (tested earlier: gap 14px / font .9rem, and at <=1100px gap 11px / font .88rem). -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9DLMKR379N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    if (location.hostname === 'focusdentalstudios.com') {
+      gtag('config', 'G-9DLMKR379N');
+      gtag('config', 'AW-686571968');
+    }
+  </script>
+  <script src="js/tracking.js" defer></script>
+  <title>Dental Technology | Same-Day Crowns &amp; Bridges | 3D Imaging &amp; Laser</title>
+  <meta name="description" content="Same-day CEREC crowns and bridges, digital scans instead of impressions, 3D CBCT imaging, computer-guided implants, and SOLEA laser dentistry.">
+  <link rel="canonical" href="https://focusdentalstudios.com/technology">
+  <link rel="icon" href="focus%20dental%20images/cropped-Focus-Dental-Studio-Black-Icon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <div class="contact-links">
+        <a href="tel:+14172481234">Call: (417) 248-1234</a>
+        <a href="sms:+14172481234">Text: (417) 248-1234</a>
+      </div>
+      <a href="https://www.google.com/maps?cid=11550317506609529472" target="_blank" rel="noopener">1722 S. Glenstone Ave, Suite O, Springfield, MO 65804</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="/">
+        <img src="focus%20dental%20images/Focus-Dental-Studio-Color-Logos-White-Blue-green-text.png" alt="Focus Dental Studio — Smile More, Smile Better">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰</button>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="/meet-the-team">Meet the Team</a></li>
+          <li><a href="/services">Services</a></li>
+          <li><a href="/focus-care">Affordable Care</a></li>
+          <li><a href="/contact">Contact Us</a></li>
+          <li><a href="tel:+14172481234" class="nav-cta">Call Today</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">Advanced Technology</span>
+      <h1>Modern Dentistry, Designed Around You</h1>
+    </div>
+  </section>
+
+  <section>
+    <div class="container center">
+      <p class="page-intro">At Focus Dental Studio, we invest in advanced technology for one reason: it makes your care faster, more comfortable, and more precise. Here&rsquo;s what that means for you.</p>
+    </div>
+  </section>
+
+  <section id="same-day-crowns" class="tint tech-section">
+    <div class="container split">
+      <div>
+        <span class="section-label">Same-Day Crowns &amp; Bridges with CEREC</span>
+        <h2 class="section-title">Your Crown or Bridge in One Visit</h2>
+        <p class="lead">A traditional crown or bridge takes two appointments, a temporary, and a few weeks of waiting. With our in-office CEREC system, we design and mill your crown or bridge right here, usually in a single visit.</p>
+      </div>
+      <div class="service-card">
+        <ul>
+          <li>One appointment instead of two</li>
+          <li>No temporary that can loosen or break</li>
+          <li>No second round of numbing or extra time off work</li>
+          <li>Strong, natural-looking zirconia or e.max ceramic, custom-matched to your smile</li>
+        </ul>
+      </div>
+    </div>
+    <!-- TODO: photo for this section (the CEREC mill, ideally with a crown in progress) -->
+  </section>
+
+  <section id="digital-impressions" class="tech-section">
+    <div class="container split split-reverse">
+      <div>
+        <span class="section-label">Digital Impressions (PrimeScan &amp; iTero)</span>
+        <h2 class="section-title">No More Goopy Impressions</h2>
+        <p class="lead">Forget biting into trays of thick impression material. A small handheld wand takes thousands of images to build a precise 3D model of your teeth in minutes, and you can watch it appear on screen.</p>
+      </div>
+      <div class="service-card">
+        <ul>
+          <li>More comfortable, with no gagging or messy material</li>
+          <li>More accurate fit for crowns and other restorations</li>
+          <li>Used to plan Invisalign&reg; treatment, so you can preview your new smile</li>
+        </ul>
+      </div>
+    </div>
+    <!-- TODO: photo for this section (scanner wand, or the 3D scan on screen next to a patient) -->
+  </section>
+
+  <section id="3d-imaging" class="tint tech-section">
+    <div class="container split">
+      <div>
+        <span class="section-label">3D Imaging (CBCT)</span>
+        <h2 class="section-title">See the Whole Picture in 3D</h2>
+        <p class="lead">Standard dental X-rays are flat, two-dimensional images. Our cone beam CT (CBCT) scanner creates a detailed 3D view of your teeth, jaw, nerves, and bone in one quick scan.</p>
+      </div>
+      <div class="service-card">
+        <ul>
+          <li>Precise, safer planning for dental implants</li>
+          <li>Clearer diagnosis of root canal problems, wisdom teeth, and hidden infections</li>
+          <li>Finds issues that regular X-rays can miss</li>
+          <li>A lower radiation dose than a conventional medical CT scan</li>
+        </ul>
+      </div>
+    </div>
+    <!-- TODO: photo for this section (the CBCT unit, or a sample 3D image with no patient information) -->
+  </section>
+
+  <section id="guided-implants" class="tech-section">
+    <div class="container split split-reverse">
+      <div>
+        <span class="section-label">Computer-Guided Implant Placement</span>
+        <h2 class="section-title">Implants Planned Precisely Before Surgery</h2>
+        <p class="lead">Using your 3D CBCT image and digital scan, we plan the exact position, angle, and depth of your implant on the computer before your procedure. A custom surgical guide then helps us place the implant exactly as planned.</p>
+      </div>
+      <div class="service-card">
+        <ul>
+          <li>Precise placement that avoids nerves and sinuses</li>
+          <li>Often a smaller incision, less discomfort, and faster healing</li>
+          <li>Shorter, more predictable appointments</li>
+          <li>Implant positioned for the best fit and look of your final tooth</li>
+        </ul>
+      </div>
+    </div>
+    <!-- TODO: photo for this section (implant plan on screen, or the surgical guide) -->
+  </section>
+
+  <section id="laser-dentistry" class="tint tech-section">
+    <div class="container split">
+      <div>
+        <span class="section-label">Laser Dentistry (SOLEA)</span>
+        <h2 class="section-title">Gentler Treatment, Often Without the Shot</h2>
+        <p class="lead">Our SOLEA laser lets us treat many cavities and gum (soft-tissue) procedures with less drilling, noise, and vibration. Many patients need little or no numbing, so there&rsquo;s no numb lip for the rest of the day.</p>
+      </div>
+      <div class="service-card">
+        <ul>
+          <li>Little or no numbing for many procedures</li>
+          <li>Less drilling, noise, and vibration</li>
+          <li>Minimal bleeding and faster healing for gum procedures</li>
+          <li>A great option for patients who feel anxious about the dentist</li>
+        </ul>
+      </div>
+    </div>
+    <!-- TODO: photo for this section (the SOLEA laser) -->
+  </section>
+
+  <section class="brand-strip">
+    <div class="container">
+      <h2>Experience the Difference</h2>
+      <p>Curious about any of our technology? Ask us at your next visit, or call/text us at (417) 248-1234 to schedule. We&rsquo;re happy to show you around.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="tel:+14172481234">Call (417) 248-1234</a>
+        <a class="btn btn-outline" href="sms:+14172481234">Text (417) 248-1234</a>
+        <a class="btn btn-outline" href="/contact">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img class="footer-logo" src="focus%20dental%20images/Focus-Dental-Studio-Color-Logos-White-Blue-green-text.png" alt="Focus Dental Studio logo">
+        <p>Where the focus is always on you. Gentle, compassionate care and advanced technology for your whole family in Springfield, MO.</p>
+      </div>
+      <div>
+        <h4>Visit Us</h4>
+        <ul>
+          <li><a href="https://www.google.com/maps?cid=11550317506609529472" target="_blank" rel="noopener">1722 S. Glenstone Ave, Suite O<br>Springfield, MO 65804</a></li>
+          <li><a href="tel:+14172481234">Call: (417) 248-1234</a></li>
+          <li><a href="sms:+14172481234">Text: (417) 248-1234</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/meet-the-team">Meet the Team</a></li>
+          <li><a href="/services">Services</a></li>
+          <li><a href="/focus-care">Affordable Care</a></li>
+          <li><a href="/contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© 2026 Focus Dental Studio — All Rights Reserved. | <a href="https://focusdentalstudios.com/privacy-policy">Privacy Policy</a></div>
+    </div>
+  </footer>
+
+</body>
+</html>
